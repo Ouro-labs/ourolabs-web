@@ -1,5 +1,6 @@
 /* People with role, credentials and awards */
 .people--full{grid-template-columns:repeat(3,minmax(0,1fr));align-items:start}
+.adviser-list{display:grid;gap:32px;max-width:40rem}
 .person--full{display:flex;flex-direction:column;gap:20px}
 .person--full > img{width:100%;aspect-ratio:4/5;object-fit:cover}
 .person__body{display:flex;flex-direction:column;gap:6px}
