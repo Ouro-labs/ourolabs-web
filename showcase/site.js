@@ -2,7 +2,7 @@
 import { PAGES } from '../content.js';
 import { STRINGS } from '../overlay.js';
 import { html, esc, pad } from '../render.js';
-import { PEOPLE, PEOPLE_PAGE, LUMA, COMMUNITY } from '../activity.js';
+import { ADVISERS, PEOPLE, PEOPLE_PAGE, LUMA, COMMUNITY } from '../activity.js';
 import { DISCORD, discordCount } from '../live.js';
 import { feed, tile } from './board.js';
 import { EVENTS, BOARD } from '../board.js';
@@ -13,15 +13,26 @@ const tiles = slugs => () => { const all = [...feed(), ...EVENTS.filter(e => e.u
 const range = (a, b) => Array.from({ length: b - a + 1 }, (_, i) => a + i);
 
 // People: role, credentials and awards from public profiles.
-function people() {
-  const card = p => '<article class="person person--full"><img src="' + esc(p.photo) + '" alt="' + esc(p.name) + '" loading="lazy" width="400" height="500">'
-    + '<div class="person__body"><b>' + esc(p.name) + ' <small>' + esc(p.en) + '</small></b><span>' + esc(p.handle) + '</span>'
+function personCard(p) {
+  return '<article class="person person--full">'
+    + (p.photo ? '<img src="' + esc(p.photo) + '" alt="' + esc(p.name) + '" loading="lazy" width="400" height="500">' : '')
+    + '<div class="person__body"><b>' + esc(p.name) + (p.en ? ' <small>' + esc(p.en) + '</small>' : '') + '</b>'
+    + (p.handle ? '<span>' + esc(p.handle) + '</span>' : '')
     + '<p class="person__role">' + esc(p.role) + '</p>'
     + '<ul class="person__facts">' + p.facts.map(f => '<li>' + esc(f) + '</li>').join('') + '</ul>'
     + (p.contribs.length ? '<div class="person__awards person__contribs"><h4>오픈소스 기여</h4><div>' + p.contribs.map(([l, h]) => '<a class="chip-link" href="' + esc(h) + '" target="_blank" rel="noopener">' + esc(l) + '</a>').join('') + '</div></div>' : '')
     + (p.awards.length ? '<div class="person__awards"><h4>수상</h4><ul>' + p.awards.map(([d, t, r]) => '<li><span>' + esc(d) + '</span><b>' + esc(t) + '</b><em>' + esc(r) + '</em></li>').join('') + '</ul></div>' : '')
     + '<div class="person__links">' + p.links.map(([l, h]) => '<a class="inline" href="' + esc(h) + '" target="_blank" rel="noopener">' + esc(l) + '</a>').join('') + '</div></div></article>';
-  return '<div class="people people--full">' + PEOPLE.map(card).join('') + '</div>';
+}
+
+function people() {
+  return '<div class="people people--full">' + PEOPLE.map(personCard).join('') + '</div>';
+}
+
+function advisers() {
+  return '<section class="sec rv" id="advisers" aria-labelledby="advisers-title"><div class="wrap">'
+    + '<h2 class="h2" id="advisers-title">' + esc(PEOPLE_PAGE.advisersTitle) + '</h2>'
+    + '<div class="adviser-list">' + ADVISERS.map(personCard).join('') + '</div></div></section>';
 }
 
 // Contributors: AI House "Resident Experts" style grid, read live from GitHub.
@@ -49,7 +60,7 @@ const eligibility = (r, b) => '<div class="pillars">' + b.items.slice(1).map(ite
 const seedSupport = () => '<div class="button-row seed-support"><a class="btn" href="#/support">후원 안내</a></div>';
 
 export const HOOKS = {
-  '/people': { skip: new Set(range(2, 5)), variant: { 0: () => '<h2 class="h2" tabindex="-1">' + esc(PEOPLE_PAGE.maintainersTitle) + '</h2>', 1: people }, after: { 'section-0': contributors } },
+  '/people': { skip: new Set(range(2, 5)), variant: { 0: () => '<h2 class="h2" tabindex="-1">' + esc(PEOPLE_PAGE.maintainersTitle) + '</h2>', 1: people }, after: { 'section-0': () => advisers() + contributors() } },
   '/news': { skip: new Set([1, 2]) },
   '/research': { skip: new Set([2, 3, 4, 5]) },
   '/seed': { skip: new Set([8, ...range(40, 47)]), variant: { 17: eligibility }, after: { 'section-37': seedSupport } },

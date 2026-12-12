@@ -155,6 +155,7 @@ export const COMMUNITY_MORE = {
 // Members: facts from each member's LinkedIn, GitHub and the profiles in docs/materials/mindai/04-profile (checked 2026-10-25).
 export const PEOPLE_PAGE = {
   maintainersTitle: 'Ouroboros 메인테이너',
+  advisersTitle: '어드바이저',
   contributorsTitle: '컨트리뷰터',
   contributorsLead: 'Ouroboros에 코드와 문서로 기여한 사람들입니다.',
   contributorsRepo: 'Q00/ouroboros',
@@ -182,21 +183,22 @@ export const PEOPLE = [
   },
   {
     name: '이상규', en: 'Sanggyu Lee', handle: 'lee3Q', photo: 'assets/people/3q-lee.jpg',
-    role: 'Ouro Labs 연구자',
+    role: '아우로랩스 AI 시스템 연구자 · Ouroboros 핵심 메인테이너',
     facts: [
-      '인간–AI 협업에서 판단의 근거, 권한의 경계, 대안 검증 연구',
-      'Ouroboros zcode 런타임·LLM 백엔드 편입, 오케스트레이터–MCP 경계의 쓰기 증거 검증',
-      '연구 도구 codbeing · Pullim · Human30',
-      '한성대학교 사회과학부'
+      'AI 에이전트 런타임, 실행 중단 시 복구, 실행 결과 검증 연구·개발',
+      'Ouroboros의 Zcode 백엔드 통합과 파일 변경 증거 검증에 기여',
+      'OOO Seed 운영·교육',
+      '인간–AI 의사결정을 연구하는 오픈소스 프로젝트 Codbeing · Human30 · Pullim',
+      '한성대학교 인공지능 전공'
     ],
     awards: [],
     contribs: [
+      ['Gajae Code', 'https://github.com/Yeachan-Heo/gajae-code'],
       ['oh-my-claudecode', 'https://github.com/Yeachan-Heo/oh-my-claudecode'],
       ['oh-my-codex', 'https://github.com/Yeachan-Heo/oh-my-codex'],
-      ['gajae-code', 'https://github.com/Yeachan-Heo/gajae-code'],
       ['opencodex', 'https://github.com/lidge-jun/opencodex']
     ],
-    links: [['GitHub', 'https://github.com/lee3Q'], ['LinkedIn', 'https://www.linkedin.com/in/lee39/']]
+    links: [['GitHub', 'https://github.com/lee3Q'], ['LinkedIn', 'https://www.linkedin.com/in/lee3q/']]
   },
   {
     name: '이정승', en: 'Sergio Lee', handle: 'sergiobuilds', photo: 'assets/people/sergiobuilds.jpg',
@@ -213,6 +215,20 @@ export const PEOPLE = [
     ],
     contribs: [],
     links: [['GitHub', 'https://github.com/sergiobuilds'], ['LinkedIn', 'https://www.linkedin.com/in/sergiobuilds']]
+  }
+];
+
+export const ADVISERS = [
+  {
+    name: 'Steven Shin',
+    role: '아우로랩스 Adviser',
+    facts: [
+      '해시드(Hashed) DevRel',
+      'AI 최전선의 작업 방식과 사람, 도구, 커뮤니티, 에이전트 실험을 기록하는 매거진 프론티어노트 운영'
+    ],
+    awards: [],
+    contribs: [],
+    links: [['프론티어노트', 'https://frontiernote.com/']]
   }
 ];
 
