@@ -174,12 +174,18 @@ export const PEOPLE = [
       'GDG Golang Korea 오거나이저 · 서울과학기술대학교 데이터사이언스 석사'
     ],
     awards: [
+      ['2026.11', 'OBA.RUN 2nd', '마루 트랙 수상 · 은팔찌 마켓'],
       ['2026', 'OBA Agentic AI Hackathon (Kakao · Hashed)', 'MeshKit 수상'],
       ['2026', 'Ralphthon', '1위 · 이후 심사위원'],
       ['2025.10', 'Google Chrome Built-in AI Challenge 2025', 'Most Valuable Feedback']
     ],
     contribs: [],
-    links: [['GitHub', 'https://github.com/Q00'], ['LinkedIn', 'https://www.linkedin.com/in/q00']]
+    links: [
+      ['GitHub', 'https://github.com/Q00'],
+      ['LinkedIn', 'https://www.linkedin.com/in/q00'],
+      ['포미', 'https://pomi.to/landing?lang=ko'],
+      ['에이전트 마켓', 'https://market.ourolabs.ai/']
+    ]
   },
   {
     name: '이상규', en: 'Sanggyu Lee', handle: 'lee3Q', photo: 'assets/people/3q-lee.jpg',
@@ -190,20 +196,20 @@ export const PEOPLE = [
       'OOO Seed 운영·교육',
       '인간–AI 의사결정을 연구하는 오픈소스 프로젝트 Codbeing · Human30 · Pullim',
       '한성대학교 인공지능 전공',
-      '개인 저장소를 제외한 공개 저장소 30곳에서 작성한 PR 156건 병합 (2026.12.12 기준)'
+      '도쿄대학교 Matsuo-Iwasawa Lab 데이터사이언스 과정'
     ],
     awards: [],
     contribs: [
-      ['Ouroboros · 60건', 'Q00/ouroboros'],
-      ['Gajae Code · 24건', 'Yeachan-Heo/gajae-code'],
-      ['Lancet · 16건', 'duke-git/lancet'],
-      ['LZ4 · 13건', 'lz4/lz4'],
-      ['Doxygen · 5건', 'doxygen/doxygen'],
-      ['Javalin · 5건', 'javalin/javalin'],
-      ['ThinkJS · 3건', 'thinkjs/thinkjs'],
-      ['oh-my-claudecode · 3건', 'Yeachan-Heo/oh-my-claudecode'],
-      ['oh-my-codex · 3건', 'Yeachan-Heo/oh-my-codex'],
-      ['opencodex · 1건', 'lidge-jun/opencodex']
+      ['Ouroboros', 'Q00/ouroboros'],
+      ['Gajae Code', 'Yeachan-Heo/gajae-code'],
+      ['Lancet', 'duke-git/lancet'],
+      ['LZ4', 'lz4/lz4'],
+      ['Doxygen', 'doxygen/doxygen'],
+      ['Javalin', 'javalin/javalin'],
+      ['ThinkJS', 'thinkjs/thinkjs'],
+      ['oh-my-claudecode', 'Yeachan-Heo/oh-my-claudecode'],
+      ['oh-my-codex', 'Yeachan-Heo/oh-my-codex'],
+      ['opencodex', 'lidge-jun/opencodex']
     ].map(([label, repo]) => [label, 'https://github.com/' + repo + '/pulls?q=is%3Apr+is%3Amerged+author%3Alee3Q']),
     links: [
       ['GitHub', 'https://github.com/lee3Q'],
