@@ -221,6 +221,7 @@ export const PEOPLE = [
 export const ADVISERS = [
   {
     name: 'Steven Shin',
+    photo: 'assets/people/steven-shin.jpg',
     role: '아우로랩스 Adviser',
     facts: [
       '해시드(Hashed) DevRel',

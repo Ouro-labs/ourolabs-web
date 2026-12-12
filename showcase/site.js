@@ -32,7 +32,7 @@ function people() {
 function advisers() {
   return '<section class="sec rv" id="advisers" aria-labelledby="advisers-title"><div class="wrap">'
     + '<h2 class="h2" id="advisers-title">' + esc(PEOPLE_PAGE.advisersTitle) + '</h2>'
-    + '<div class="adviser-list">' + ADVISERS.map(personCard).join('') + '</div></div></section>';
+    + '<div class="people people--full">' + ADVISERS.map(personCard).join('') + '</div></div></section>';
 }
 
 // Contributors: AI House "Resident Experts" style grid, read live from GitHub.
