@@ -189,16 +189,27 @@ export const PEOPLE = [
       'Ouroboros의 Zcode 백엔드 통합과 파일 변경 증거 검증에 기여',
       'OOO Seed 운영·교육',
       '인간–AI 의사결정을 연구하는 오픈소스 프로젝트 Codbeing · Human30 · Pullim',
-      '한성대학교 인공지능 전공'
+      '한성대학교 인공지능 전공',
+      '개인 저장소를 제외한 공개 저장소 30곳에서 작성한 PR 156건 병합 (2026.12.12 기준)'
     ],
     awards: [],
     contribs: [
-      ['Gajae Code', 'https://github.com/Yeachan-Heo/gajae-code'],
-      ['oh-my-claudecode', 'https://github.com/Yeachan-Heo/oh-my-claudecode'],
-      ['oh-my-codex', 'https://github.com/Yeachan-Heo/oh-my-codex'],
-      ['opencodex', 'https://github.com/lidge-jun/opencodex']
-    ],
-    links: [['GitHub', 'https://github.com/lee3Q'], ['LinkedIn', 'https://www.linkedin.com/in/lee3q/']]
+      ['Ouroboros · 60건', 'Q00/ouroboros'],
+      ['Gajae Code · 24건', 'Yeachan-Heo/gajae-code'],
+      ['Lancet · 16건', 'duke-git/lancet'],
+      ['LZ4 · 13건', 'lz4/lz4'],
+      ['Doxygen · 5건', 'doxygen/doxygen'],
+      ['Javalin · 5건', 'javalin/javalin'],
+      ['ThinkJS · 3건', 'thinkjs/thinkjs'],
+      ['oh-my-claudecode · 3건', 'Yeachan-Heo/oh-my-claudecode'],
+      ['oh-my-codex · 3건', 'Yeachan-Heo/oh-my-codex'],
+      ['opencodex · 1건', 'lidge-jun/opencodex']
+    ].map(([label, repo]) => [label, 'https://github.com/' + repo + '/pulls?q=is%3Apr+is%3Amerged+author%3Alee3Q']),
+    links: [
+      ['GitHub', 'https://github.com/lee3Q'],
+      ['LinkedIn', 'https://www.linkedin.com/in/lee3q/'],
+      ['전체 병합 PR', 'https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Alee3Q+-user%3Alee3Q&type=pullrequests']
+    ]
   },
   {
     name: '이정승', en: 'Sergio Lee', handle: 'sergiobuilds', photo: 'assets/people/sergiobuilds.jpg',
